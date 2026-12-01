@@ -1,0 +1,26 @@
+{
+  "input": "./data",
+  "analysis": {
+    "system": [],
+    "exclude_sat": [],
+    "freq": [],
+    "timestart": null,
+    "timeend": null
+  },
+  "lli": true,
+  "precision": {
+    "apply_filters": true,
+    "cn0_min_dbhz": 41
+  },
+  "ephemeris": {
+    "download": false,
+    "timeout_seconds": 15
+  },
+  "orbit": [],
+  "output": {
+    "dir": "./output",
+    "write_png": true,
+    "write_csv": true,
+    "write_pdf": true
+  }
+}
